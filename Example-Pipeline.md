@@ -1,7 +1,11 @@
 ## Rebuild a project and update QA instance
 
 1. First you want to make sure you have pushed to `master` branch, and secret file is pushed to S3.
-2. Type the following message: `@wb-deployment-bot run build {project name}`. Ex. `@wb-deployment-bot run build wolfbeacon-apidoc-gen`.
+
+2. The build should automatically start, if not do step 2a.
+
+2a. Type the following message: `@wb-deployment-bot run build {project name}`. Ex. `@wb-deployment-bot run build wolfbeacon-apidoc-gen`.
+
 3. You should receive a message like the following.
 
 ![](https://i.imgur.com/YCLTfdu.png)
